@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerSignalRFacePalm", "ServerSignalRFacePalm.csproj", "{4A397628-9680-4961-ACF9-5E1471A9BAA2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WPF", "..\WPF\WPF.csproj", "{3E0F3896-77B7-4A89-AAE4-528C9E039F37}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Test", "Test", "{36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4A397628-9680-4961-ACF9-5E1471A9BAA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A397628-9680-4961-ACF9-5E1471A9BAA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A397628-9680-4961-ACF9-5E1471A9BAA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A397628-9680-4961-ACF9-5E1471A9BAA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E0F3896-77B7-4A89-AAE4-528C9E039F37}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E0F3896-77B7-4A89-AAE4-528C9E039F37}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E0F3896-77B7-4A89-AAE4-528C9E039F37}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E0F3896-77B7-4A89-AAE4-528C9E039F37}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4A397628-9680-4961-ACF9-5E1471A9BAA2} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+		{3E0F3896-77B7-4A89-AAE4-528C9E039F37} = {36D591C7-65C7-A0D1-1CBC-10CDE441BDC8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AD9CD1DE-D513-4172-8993-AFE36A98CA77}
+	EndGlobalSection
+EndGlobal

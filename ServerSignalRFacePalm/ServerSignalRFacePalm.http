@@ -1,0 +1,6 @@
+@ServerSignalRFacePalm_HostAddress = http://localhost:5124
+
+GET {{ServerSignalRFacePalm_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
